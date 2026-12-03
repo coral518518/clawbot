@@ -1,0 +1,20 @@
+{
+  "manifest_version": 1,
+  "application": "7deaefe2-c27c-4428-bc21-eb53ce013f76",
+  "services": [],
+  "health": "/health",
+  "region": "usa",
+  "egress": [
+    "ilinkai.weixin.qq.com",
+    "d1.coral001.de5.net",
+    "job.coral.cc.cd"
+  ],
+  "audience": {
+    "kind": "public"
+  },
+  "packages": [],
+  "smoke_paths": [
+    "/",
+    "/health"
+  ]
+}
